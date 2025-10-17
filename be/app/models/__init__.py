@@ -1,0 +1,1 @@
+from .obat import Medicine, medicine_schema, medicines_schema

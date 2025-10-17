@@ -1,0 +1,1 @@
+from .obat_routes import obat_bp
